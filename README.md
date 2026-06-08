@@ -1,4 +1,3 @@
-# devops-pipeline-factory
 # DevOps Pipeline Factory
 
 ## Overview
